@@ -22,8 +22,8 @@
   <circle cx="36" cy="127" r="4" fill="#3178c6"/>
   <text x="52" y="132" font-family="'JetBrains Mono', monospace" font-size="14" fill="#E9ECEF">TypeScript</text>
   <rect x="180" y="118" width="560" height="18" fill="#0b0d0f" stroke="#000" stroke-width="2"/>
-  <g class="bar"><rect x="181" y="119" width="194.9" height="16" fill="#3178c6"/><rect x="181" y="119" width="194.9" height="16" fill="url(#ht)"/></g>
-  <text x="808" y="132" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" fill="#C6FF00">34.8%</text>
+  <g class="bar"><rect x="181" y="119" width="194.3" height="16" fill="#3178c6"/><rect x="181" y="119" width="194.3" height="16" fill="url(#ht)"/></g>
+  <text x="808" y="132" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="14" fill="#C6FF00">34.7%</text>
   <circle cx="36" cy="161" r="4" fill="#3572A5"/>
   <text x="52" y="166" font-family="'JetBrains Mono', monospace" font-size="14" fill="#E9ECEF">Python</text>
   <rect x="180" y="152" width="560" height="18" fill="#0b0d0f" stroke="#000" stroke-width="2"/>
